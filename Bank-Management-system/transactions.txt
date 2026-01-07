@@ -1,0 +1,2 @@
+Account: 1001 | Deposit | Amount: 5000.00
+Account: 1001 | Withdraw | Amount: 5000.00
